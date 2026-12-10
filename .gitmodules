@@ -13,7 +13,7 @@
 [submodule "manager-dashboard"]
     path = manager-dashboard
     url = git@github.com:mapswipe/manager-dashboard.git
-    branch = v0.5.0
+    branch = v0.5.1
 [submodule "mapswipe-web"]
     path = mapswipe-web
     url = git@github.com:mapswipe/mapswipe-web.git
